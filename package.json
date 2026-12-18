@@ -5,7 +5,7 @@
   "main": "index.js",
   "dependencies": {
     "@gofynd/fdk-client-javascript": "^3.37.0",
-    "@gofynd/fdk-extension-javascript": "^2.1.0",
+    "@gofynd/fdk-extension-javascript": "^2.2.0",
     "body-parser": "^1.20.3",
     "cookie-parser": "^1.4.6",
     "crypto-js": "^4.1.1",
@@ -23,5 +23,8 @@
     "@types/jest": "^29.5.13",
     "jest": "^29.7.0",
     "nodemon": "^3.0.1"
+  },
+  "allowScripts": {
+    "sqlite3": true
   }
 }
